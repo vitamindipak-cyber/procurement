@@ -689,7 +689,7 @@ export const CompleteLawCorpusView: React.FC = () => {
                     </span>
                   )}
                   <span className="text-xs text-slate-500">
-                    {activeLaw === 'act' ? 'नेपाल कानून आयोग / राजपत्र' : '१६औँ संशोधन समावेश भएको मूल पाठ'}
+                    {activeLaw === 'act' ? 'नेपाल कानून आयोग / राजपत्र · अध्यादेश, २०८३ समेत' : '१६औँ संशोधन समावेश भएको मूल पाठ'}
                   </span>
                 </div>
               </div>

@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { AMENDMENT_16_HIGHLIGHTS } from '../data/completeLawData';
 import { AMENDMENT_16_COMPARISONS } from '../data/amendmentComparisonsData';
+import { AMENDMENT_2083_PROVISIONS } from '../data/amendment2083Data';
 import { AmendmentComparisonCard } from './AmendmentComparisonCard';
 
 export const AmendmentsHighlightView: React.FC = () => {
@@ -20,14 +21,14 @@ export const AmendmentsHighlightView: React.FC = () => {
     {
       topic: 'बोलपत्र छनोटको विधि (Bid Selection)',
       oldProvision: 'सारभूत रूपमा प्रभावग्राही बोलपत्रहरू मध्ये सबैभन्दा न्यूनतम अङ्क कबोल गर्ने (Lowest Evaluated Substantially Responsive Bidder) छनोट हुने।',
-      newProvision: '३०% भन्दा बढी घटेकालाई हटाएपछि सारभूत रूपमा प्रभावग्राही बोलपत्रहरूको औसत अङ्क (Average Price) निकालिने र सो औसत अङ्कसँग सबैभन्दा नजिक भएको बोलपत्र छनोट हुने।',
+      newProvision: 'औसत निकटताको विधि लागू हुने खरिदमा ३०% भन्दा बढी घटेका बोलपत्र हटाई बाँकी सारभूत रूपमा प्रभावग्राही बोलपत्रहरूको औसत अङ्कसँग सबैभन्दा नजिकको बोलपत्र छनोट हुन्छ। तर दफा २५(७ग) मा पर्ने अन्तर्राष्ट्रिय बोलपत्र वा राजपत्रमा तोकिएका मालसामानमा लागत अनुमानभन्दा सारभूत रूपमा बढी नभएको न्यूनतम मूल्याङ्कित बोलपत्र छनोट गर्नुपर्छ।',
       legalRef: 'ऐन दफा २५(५क/७क), नियम ३१ज, ६५च',
       impact: 'अत्यधिक घटेर काम अलपत्र पार्ने र न्यून बिडिङको विकृति पूर्ण रूपमा अन्त्य हुने।',
     },
     {
       topic: 'अत्यधिक घटेको बोलपत्र खारेजी (30% Cut-off)',
       oldProvision: 'जतिसुकै कम कबोल गरे पनि थप कार्यसम्पादन जमानत लिई ठेक्का सम्झौता गर्नुपर्ने बाध्यता।',
-      newProvision: 'स्वीकृत लागत अनुमान भन्दा ३० प्रतिशत भन्दा बढी घटेर कबोल गर्ने बोलपत्रदातालाई मूल्याङ्कन प्रक्रियाबाटै स्वतः हटाइने (Disqualified)।',
+      newProvision: 'दफा २५(७ख) मा ३० प्रतिशतभन्दा बढी घटेर कबुल गर्ने अवस्थासँगै लागत अनुमानभन्दा सारभूत रूपमा बढी कबोल गर्ने अवस्था पनि समेटिएको छ। लागू हुने आधार तथा प्रक्रिया नियमावलीबमोजिम पालना गर्नुपर्छ।',
       legalRef: 'ऐन दफा २५(७ख), नियम ६५च(४क)',
       impact: 'अवास्तविक र गुणस्तरहीन कम दरमा ठेक्का हाल्ने प्रवृत्ति स्वतः रोकिने।',
     },
@@ -99,12 +100,44 @@ export const AmendmentsHighlightView: React.FC = () => {
             <span>ऐन तथा नियमावलीका नयाँ प्रावधानहरू</span>
           </div>
           <h2 className="text-xl sm:text-3xl font-extrabold text-white">
-            सार्वजनिक खरिद १६औँ संशोधन तथा ऐनको दोस्रो संशोधनका मुख्य विशेषताहरू
+            सार्वजनिक खरिद ऐन दोस्रो संशोधन र नियमावली १६औँ संशोधन तथा केही नेपाल ऐन संशोधन गर्ने अध्यादेश, २०८३ का मुख्य विशेषताहरू
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
-            सार्वजनिक खरिद ऐन र नियमावलीमा हालसालै भएका ऐतिहासिक संशोधनहरू—जसले न्यून बिडिङको समस्या, ठेक्का ओगट्ने प्रवृत्ति र प्रक्रियागत ढिलासुस्तीलाई अन्त्य गरी खरिद प्रक्रियालाई नतिजामुखी बनाएका छन्।
+            सार्वजनिक खरिद ऐनको दोस्रो संशोधन तथा नियमावलीको १६औँ संशोधन र अध्यादेश, २०८३ का व्यवस्था।
           </p>
         </div>
+      </div>
+
+      <section className="space-y-4" aria-labelledby="amendment-2083-heading">
+        <div>
+          <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 uppercase tracking-wide">
+            <FileCheck2 className="w-4 h-4" />
+            <span>सार्वजनिक खरिद ऐन, २०६३ मा संशोधन</span>
+          </div>
+          <h3 id="amendment-2083-heading" className="text-lg sm:text-xl font-bold text-slate-900 mt-1">
+            केही नेपाल ऐन संशोधन गर्ने अध्यादेश, २०८३ का व्यवस्थाहरू
+          </h3>
+          <p className="text-xs text-slate-600 mt-1">
+            तलका बुँदाहरू अध्यादेशले सार्वजनिक खरिद ऐनमा गरेको संशोधनको सार हुन्।
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          {AMENDMENT_2083_PROVISIONS.map((item) => (
+            <article key={item.reference} className="rounded-xl border border-blue-100 bg-white p-4 shadow-xs">
+              <span className="inline-block rounded-sm bg-blue-50 px-2 py-0.5 text-[11px] font-mono font-bold text-blue-800">
+                {item.reference}
+              </span>
+              <h4 className="mt-2 text-sm font-bold text-slate-900">{item.title}</h4>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-700">{item.summary}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <div className="pt-2">
+        <h3 id="amendment-combined-heading" className="text-lg sm:text-xl font-bold text-slate-900">
+          ऐनको दोस्रो र नियमावलीको १६औँ संशोधनका विशेषताहरू
+        </h3>
       </div>
 
       {/* Highlights Grid */}
